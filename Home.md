@@ -7,7 +7,7 @@
 ### 3. [Feasibility Study]()
 ### 4. Journals
 #### - [Ethan Carter](https://github.com/stewajos/team-justice-in-alloc/wiki/Ethan-Carter---Journal)
-#### - [Joshua Stewart]() 
+#### - [Joshua Stewart](https://github.com/stewajos/team-justice-in-alloc/wiki/Joshua-Stewart-Journal) 
 #### - [Kyler Kupres]() 
 ### 5. [Links and Resources]()
 
