@@ -9,7 +9,9 @@
 #### - [Ethan Carter](https://github.com/stewajos/team-justice-in-alloc/wiki/Ethan-Carter---Journal)
 #### - [Joshua Stewart](https://github.com/stewajos/team-justice-in-alloc/wiki/Joshua-Stewart-Journal) 
 #### - [Kyler Kupres](https://github.com/stewajos/team-justice-in-alloc/wiki/Journal-Entries---Kyler-Kupres) 
-### 5. [Links and Resources]()
+### 5. Deliverables
+#### - [Sprint 1]()
+### 6. [Links and Resources]()
 
 ## Project Summary
 
