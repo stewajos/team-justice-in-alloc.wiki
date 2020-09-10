@@ -1,5 +1,3 @@
-# Home
-
 ## Table of Contents
 
 ### 1. Project Summary
