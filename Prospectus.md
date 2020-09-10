@@ -26,12 +26,21 @@ During this time of Covid-19 spreading around the world, we have seen unpreceden
 # **Relevant Ethical Principles**
 
 **1.4** Be fair and take action not to discriminate.
+
 **1.6** Respect privacy.
+
 **1.7** Honor confidentiality.
+
 **1.2** Avoid harm.
+
 **2.1** Strive to achieve high quality in both the processes and products of professional work.
+
 **2.3** Know and respect existing rules pertaining to professional work.
+
 **2.9** Design and implement systems that are robustly and usably secure.
+
 **3.4** Articulate, apply, and support policies and processes that reflect the principles of the Code.
+
 **3.5** Create opportunities for members of the organization or group to grow as professionals.
+
 **3.7** Recognize and take special care of systems that become integrated into the infrastructure of society.
