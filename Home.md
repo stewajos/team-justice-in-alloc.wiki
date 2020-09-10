@@ -8,10 +8,10 @@
 ### 4. Journals
 #### - [Ethan Carter](https://github.com/stewajos/team-justice-in-alloc/wiki/Ethan-Carter---Journal)
 #### - [Joshua Stewart](https://github.com/stewajos/team-justice-in-alloc/wiki/Joshua-Stewart-Journal) 
-#### - [Kyler Kupres]() 
+#### - [Kyler Kupres](https://github.com/stewajos/team-justice-in-alloc/wiki/Journal-Entries---Kyler-Kupres) 
 ### 5. [Links and Resources]()
 
 ## Project Summary
 
-Project Alek is to create a means of randomizing the selections of individuals for limited goods. This is developed with the coordination and assistance of [GVSU]() and [Dr. Byrnes](). 
+Project Alek is to create a means of randomizing the selections of individuals for limited goods. This is developed with the coordination and assistance of [GVSU](https://www.gvsu.edu/) and [Dr. Byrnes](https://www.gvsu.edu/philosophy/jeffrey-byrnes-145.htm). 
 
