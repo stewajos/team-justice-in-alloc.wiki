@@ -13,5 +13,5 @@
 
 ## Project Summary
 
-Project Alek is to create a means of randomizing the selections of individuals for limited goods. This is developed with the coordination and assistance of [GVSU](https://www.gvsu.edu/) and [Dr. Byrnes](https://www.gvsu.edu/philosophy/jeffrey-byrnes-145.htm). 
+Project Alek exists to create a means of randomizing the selections of individuals for limited goods/services with the ability to generate reports on the means of this selection. This is developed with the coordination and assistance of [GVSU](https://www.gvsu.edu/) and [Dr. Byrnes](https://www.gvsu.edu/philosophy/jeffrey-byrnes-145.htm). 
 
