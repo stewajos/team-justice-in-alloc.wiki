@@ -22,3 +22,16 @@
 During this time of Covid-19 spreading around the world, we have seen unprecedented needs for scarce medical resources. It has been found that the most ethical way to handle this dillema is to allocate resources in a completely random way. This would be done to avoid any biases / transgressions that may fuel a person to supply these resources to one party over the other despite being in the same situations. Our initial audience is the medical field but the application of this could be used for many related situations.
 
 **Description of Intended Features/Backlog**
+
+# **Relevant Ethical Principles**
+
+**1.4** Be fair and take action not to discriminate.
+**1.6** Respect privacy.
+**1.7** Honor confidentiality.
+**1.2** Avoid harm.
+**2.1** Strive to achieve high quality in both the processes and products of professional work.
+**2.3** Know and respect existing rules pertaining to professional work.
+**2.9** Design and implement systems that are robustly and usably secure.
+**3.4** Articulate, apply, and support policies and processes that reflect the principles of the Code.
+**3.5** Create opportunities for members of the organization or group to grow as professionals.
+**3.7** Recognize and take special care of systems that become integrated into the infrastructure of society.
