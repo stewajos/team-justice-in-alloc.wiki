@@ -12,3 +12,9 @@
 **Kyler K:** Kyler has very little background with back end production. Although he has been gaining ground with implementing back-end solutions he has not had much practice coding it himself. He is also attempting to grow in terms of front-end stylization. Although he has made a few apps there is always room to grow and explore new UI ideas that help make an app usable. 
 
 **Joshua S:** Joshua has little experience with mobile development. He has exposure to some of the components he has no hands-on experience. He is growing as a developer and hopes to utilize his experience with full-stack development.
+
+# **Project Description**
+
+**Background**
+
+During this time of Covid-19 spreading around the world, we have seen unprecedented needs for scarce medical resources. It has been found that the most ethical way to handle this dillema is to allocate resources in a completely random way. This would be done to avoid any biases / transgressions that may fuel a person to supply these resources to one party over the other despite being in the same situations. Our initial audience is the medical field but the application of this could be used for many related situations.
