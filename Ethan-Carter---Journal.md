@@ -1,9 +1,12 @@
 # Ethan Carter - Journal
 
-## 9/2/2020 - x hours
-Description
+### 09/05/2020 - .25 hours
+Team communications and setting up meeting with Dr. Byrnes
 
-## 9/2/2020 - x hours
-Description
+### 09/08/2020 - .5 hours
+Meeting with Dr. Byrnes and the rest of the team
 
-## Total Time - 
+### 09/10/2020 - 1.25 hours
+Met with the team to finish the prospectus and begin setting up the project
+
+# Total Time - 2 hours
