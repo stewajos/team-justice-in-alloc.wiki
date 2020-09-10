@@ -11,6 +11,8 @@
 
 **Kyler K:** Kyler has very little background with back end production. Although he has been gaining ground with implementing back-end solutions he has not had much practice coding it himself. He is also attempting to grow in terms of front-end stylization. Although he has made a few apps there is always room to grow and explore new UI ideas that help make an app usable. 
 
+**Ethan Carter:**: Ethan has no experience in mobile development, but hopes to become familiar with Flutter and to work on project management skills. He hopes to keep building on his strengths and set up deployment pipelines as well as connect the multiple tools to make this project as easy as possible for everyone involved. 
+
 **Joshua S:** Joshua has little experience with mobile development. He has exposure to some of the components he has no hands-on experience. He is growing as a developer and hopes to utilize his experience with full-stack development.
 
 # **Project Description**
