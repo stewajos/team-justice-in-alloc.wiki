@@ -1,1 +1,1 @@
-Welcome to the team-justice-in-alloc wiki!
+### **Summary of Technical Strengths**
