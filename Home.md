@@ -1,3 +1,6 @@
 # **Team Description**
 
 **Kyler K:** Kyler is currently majoring in Computer Science with a minor in Computer Engineering. He is currently working as a Software Engineer mainly focusing on Front-End mobile / web solutions for the e-commerce / distribution industry. Programming strengths include coding in Flutter - Java - C - ect. and has worked on multiple mobile projects besides the ones at his current position. 
+
+
+**Ethan Carter:** Ethan is a senior finishing up his last two semesters at GVSU. Currently employed at OST, he works with the App Support team as a consultant to debug and fix challenging issues after the development cycle has finished. Work generally involves skills such as ADO, AWS, C#, .NET Core, Angularjs, Vuejs, PHP, JS, TS, SASS,  SQL, MSSQL and more. You get the most out of him when there are clear instructions and needs defined, and tends to be a bulldozer in the idea space if it's empty. The product must be of high quality, so there often delays in work to ensure that.`
