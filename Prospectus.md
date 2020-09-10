@@ -5,6 +5,8 @@
 
 **Ethan Carter:** Ethan is a senior finishing up his last two semesters at GVSU. Currently employed at OST, he works with the App Support team as a consultant to debug and fix challenging issues after the development cycle has finished. Work generally involves skills such as ADO, AWS, C#, .NET Core, Angularjs, Vuejs, PHP, JS, TS, SASS,  SQL, MSSQL and more. You get the most out of him when there are clear instructions and needs defined, and tends to be a bulldozer in the idea space if it's empty. The product must be of high quality, so there often delays in work to ensure that.`
 
+**Joshua S:** Joshua is currently majoring in Computer Science. He is working as a web developer at Consumers Energy focusing on Power Applications by Microsoft and SharePoint sites. Programming strengths include C# -Java - and .net frameworks. Joshua has worked on Web development in his current position.
+
 # **Anticipation of Growth Areas**
 
 **Kyler K:** Kyler has very little background with back end production. Although he has been gaining ground with implementing back-end solutions he has not had much practice coding it himself. He is also attempting to grow in terms of front-end stylization. Although he has made a few apps there is always room to grow and explore new UI ideas that help make an app usable. 
