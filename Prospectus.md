@@ -23,6 +23,13 @@ During this time of Covid-19 spreading around the world, we have seen unpreceden
 
 **Description of Intended Features/Backlog**
 
+-Randomize choices based on the available equipment. 
+
+-The input of proxy information.
+
+-Generation of a report that breaks down how the choice was arrived at as well as who ran the test. 
+
+- A log that details who ran tests and how many times that test was run by said user. 
 # **Relevant Ethical Principles**
 
 **1.4** Be fair and take action not to discriminate.
