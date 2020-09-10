@@ -4,10 +4,14 @@
 
 ### 1. Project Summary
 ### 2. [Prospectus](https://github.com/stewajos/team-justice-in-alloc/wiki/Prospectus)
-### 3. Feasibility Study
+### 3. [Feasibility Study]()
 ### 4. Journals
-#### - Ethan Carter
-#### - Josh 
-#### - Kyler 
-### 5. Links and Resources
+#### - [Ethan Carter](https://github.com/stewajos/team-justice-in-alloc/wiki/Ethan-Carter---Journal)
+#### - [Josh]() 
+#### - [Kyler]() 
+### 5. [Links and Resources]()
+
+## Project Summary
+
+Project Alek is to create a means of randomizing the selections of individuals for limited goods. This is developed with the coordination and assistance of [GVSU]() and [Dr. Byrnes](). 
 
