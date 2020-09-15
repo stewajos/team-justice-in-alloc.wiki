@@ -10,6 +10,9 @@ Meeting with Dr. Byrnes and the rest of the team
 Met with the team to finish the prospectus and begin setting up the project
 
 ### 09/11/2020 - 1.50 hours
-Built android studio, got the AVM running
+Built android studio, got the AVM running. Set up tasks on Zenhub.
 
-# Total Time - 4.5 hours
+### 09/15/2020 - .5
+Prospectus meeting and set up new Slack channal.
+
+# Total Time - 5.0 hours
