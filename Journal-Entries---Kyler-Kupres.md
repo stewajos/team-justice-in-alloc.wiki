@@ -10,4 +10,7 @@ Creating the initial Flutter project and pushing to our repository. Will put thi
 ### 09/15/2020 (3hrs)
 Read up on Flutter web support as we would like to knock out 3 platforms at the same time. I've only ever worked with Android and iOS so I wanted to look up how this is done. 
 
-# Total: 8.5 hours
+### 09/15/2020 (2hrs)
+Spend an extra large amount of time dealing with CASE FILE SYSTEM mismatch errors and emulation errors with my AMD processor and Mac. I was trying to get one of the two platforms to work but believe I accidentally broke them both instead.
+
+# Total: 10.5 hours
