@@ -12,10 +12,10 @@ Met with the team to finish the prospectus and begin setting up the project
 ### 09/11/2020 - 1.50 hours
 Built android studio, got the AVM running. Set up tasks on Zenhub.
 
-### 09/15/2020 - .5
+### 09/15/2020 - .5 hours
 Prospectus meeting and set up new Slack channal.
 
-### 09/16/2020 - 3.00
+### 09/16/2020 - 3.00 hours
 Worked on sorting out all my build issues. Set up Dart, Flutter and Java SDK, working on accepting android studio licenses.
 
 # Total Time - 8.0 hours
