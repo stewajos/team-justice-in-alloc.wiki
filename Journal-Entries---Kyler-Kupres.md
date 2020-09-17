@@ -16,4 +16,7 @@ Spend an extra large amount of time dealing with CASE FILE SYSTEM mismatch error
 ### 06/16/2020 (3hrs)
 Working on initial home screen and adding some more files / folders to the mix. Managed to get my Mac to actually work with the emulation so I will be able to start coding more seriously.
 
-# Total: 13.5 hours
+### 06/16/2020 (2hrs)
+Added a home page with a title at the top. Added an email text field that can be used for testing although it is currently not hooked up to anything. Started to get the initial design of the app in place.
+
+# Total: 15.5 hours
