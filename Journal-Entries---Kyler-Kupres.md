@@ -13,4 +13,7 @@ Read up on Flutter web support as we would like to knock out 3 platforms at the 
 ### 09/15/2020 (2hrs)
 Spend an extra large amount of time dealing with CASE FILE SYSTEM mismatch errors and emulation errors with my AMD processor and Mac. I was trying to get one of the two platforms to work but believe I accidentally broke them both instead.
 
-# Total: 10.5 hours
+### 06/16/2020 (3hrs)
+Working on initial home screen and adding some more files / folders to the mix. Managed to get my Mac to actually work with the emulation so I will be able to start coding more seriously.
+
+# Total: 13.5 hours
