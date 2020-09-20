@@ -13,10 +13,15 @@ Read up on Flutter web support as we would like to knock out 3 platforms at the 
 ### 09/15/2020 (2hrs)
 Spend an extra large amount of time dealing with CASE FILE SYSTEM mismatch errors and emulation errors with my AMD processor and Mac. I was trying to get one of the two platforms to work but believe I accidentally broke them both instead.
 
-### 06/16/2020 (3hrs)
+### 09/16/2020 (3hrs)
 Working on initial home screen and adding some more files / folders to the mix. Managed to get my Mac to actually work with the emulation so I will be able to start coding more seriously.
 
-### 06/16/2020 (2hrs)
+### 09/16/2020 (2hrs)
 Added a home page with a title at the top. Added an email text field that can be used for testing although it is currently not hooked up to anything. Started to get the initial design of the app in place.
 
-# Total: 15.5 hours
+### 09/20/2020 (5hrs)
+Working on the Feasibility study and programming.
+Added three other text boxes to the project in order to have more data entry
+Added a continue button
+
+# Total: 20.5 hours
