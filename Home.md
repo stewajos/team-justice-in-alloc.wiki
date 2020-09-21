@@ -2,7 +2,7 @@
 
 ### 1. Project Summary
 ### 2. [Prospectus](https://github.com/stewajos/team-justice-in-alloc/wiki/Prospectus)
-### 3. [Feasibility Study](https://docs.google.com/document/d/1SUiAgPQN87kphjDy2lE2T-mK9vZ00aBmXnk-YtBng1w)
+### 3. [Feasibility Study](https://docs.google.com/document/d/1wybZaIroyTQv-1rsj6mA1iZTtbp-tXNcTuZMZYkJczU)
 ### 4. Journals
 #### - [Ethan Carter](https://github.com/stewajos/team-justice-in-alloc/wiki/Ethan-Carter---Journal)
 #### - [Joshua Stewart](https://github.com/stewajos/team-justice-in-alloc/wiki/Joshua-Stewart-Journal) 
