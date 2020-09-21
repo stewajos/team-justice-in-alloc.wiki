@@ -21,4 +21,7 @@ Worked on sorting out all my build issues. Set up Dart, Flutter and Java SDK, wo
 ### 09/19/2020 - .5 hours
 Time spent and receiving communications and other documentation. 
 
-# Total Time - 8.5 hours
+### 09/20/2020 - 6.5 hours
+Sorted out my build issues and documented steps to build in the README. Met with the team to do a feasibility study. Tidied up our presentation and added presenters notes, and created a unifying theme and logo for the future. 
+
+# Total Time - 15.0 hours
