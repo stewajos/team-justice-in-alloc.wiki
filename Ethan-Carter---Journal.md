@@ -24,4 +24,10 @@ Time spent and receiving communications and other documentation.
 ### 09/20/2020 - 6.5 hours
 Sorted out my build issues and documented steps to build in the README. Met with the team to do a feasibility study. Tidied up our presentation and added presenters notes, and created a unifying theme and logo for the future. 
 
-# Total Time - 15.0 hours
+### 09/21/2020 - 2.5 hours
+Helped Josh get his build up and running, and then worked on hosting the project as a webapp.
+
+### 09/22/2020 - .75 hours
+Prepared some notes and met with Dr. Byrnes and the team to go over progress, a technical overview and get some feedback.
+
+# Total Time - 18.25 hours
