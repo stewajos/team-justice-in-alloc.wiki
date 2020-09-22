@@ -28,6 +28,6 @@ Sorted out my build issues and documented steps to build in the README. Met with
 Helped Josh get his build up and running, and then worked on hosting the project as a webapp.
 
 ### 09/22/2020 - 5 hours
-Prepared some notes and met with Dr. Byrnes and the team to go over progress, a technical overview and get some feedback.
+Prepared some notes and met with Dr. Byrnes and the team to go over progress, a technical overview and get some feedback. Updated the mock up design based on feedback and tidied up the feasibility presentation.
 
 # Total Time - 22.5 hours
