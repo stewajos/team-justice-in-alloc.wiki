@@ -27,7 +27,7 @@ Sorted out my build issues and documented steps to build in the README. Met with
 ### 09/21/2020 - 2.5 hours
 Helped Josh get his build up and running, and then worked on hosting the project as a webapp.
 
-### 09/22/2020 - .75 hours
+### 09/22/2020 - 5 hours
 Prepared some notes and met with Dr. Byrnes and the team to go over progress, a technical overview and get some feedback.
 
-# Total Time - 18.25 hours
+# Total Time - 22.5 hours
