@@ -30,4 +30,7 @@ Helped Josh get his build up and running, and then worked on hosting the project
 ### 09/22/2020 - 5 hours
 Prepared some notes and met with Dr. Byrnes and the team to go over progress, a technical overview and get some feedback. Updated the mock up design based on feedback and tidied up the feasibility presentation.
 
-# Total Time - 22.5 hours
+### 09/23/2020 - 2.5 hours
+Added firebase to project, created a projalek account for it and shared it with the team. Made some presentation changes and presented the project to the class.
+
+# Total Time - 25 hours
