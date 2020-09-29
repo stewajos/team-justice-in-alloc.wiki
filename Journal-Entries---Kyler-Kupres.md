@@ -24,4 +24,10 @@ Working on the Feasibility study and programming.
 Added three other text boxes to the project in order to have more data entry
 Added a continue button
 
-# Total: 20.5 hours
+### 09/22/2020 (4 hr)
+Had a meeting with Dr. Byrnes in regards to progress made and what else we should add to the application. Finalized changes to our presentation for Wednesday and added a new design for the application.
+
+### 09/28/2020 (2hr)
+Added new tasks in relation to the new UI for this first sprint. Started to work on Sprint 1
+
+# Total: 26.5 hours
