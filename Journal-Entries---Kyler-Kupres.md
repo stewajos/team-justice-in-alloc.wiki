@@ -30,4 +30,8 @@ Had a meeting with Dr. Byrnes in regards to progress made and what else we shoul
 ### 09/28/2020 (2hr)
 Added new tasks in relation to the new UI for this first sprint. Started to work on Sprint 1
 
-# Total: 26.5 hours
+### 09/30/2020 (5hrs)
+Added a sidebar following the design that was desired by the team. There is a space for the list / other aspects of the app that we will need. 
+User profile shows at the top but is only going to show the email that will appear in the application.
+
+# Total: 31.5 hours
