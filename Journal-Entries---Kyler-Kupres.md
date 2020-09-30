@@ -33,5 +33,6 @@ Added new tasks in relation to the new UI for this first sprint. Started to work
 ### 09/30/2020 (5hrs)
 Added a sidebar following the design that was desired by the team. There is a space for the list / other aspects of the app that we will need. 
 User profile shows at the top but is only going to show the email that will appear in the application.
+Features: Home, History, Setting, and Help buttons that are all ready to be hooked up to their respective pages. 
 
 # Total: 31.5 hours
