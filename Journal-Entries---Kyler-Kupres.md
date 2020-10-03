@@ -30,9 +30,12 @@ Had a meeting with Dr. Byrnes in regards to progress made and what else we shoul
 ### 09/28/2020 (2hr)
 Added new tasks in relation to the new UI for this first sprint. Started to work on Sprint 1
 
-### 09/30/2020 (5hrs)
+### 09/30/2020 (7hrs)
 Added a sidebar following the design that was desired by the team. There is a space for the list / other aspects of the app that we will need. 
 User profile shows at the top but is only going to show the email that will appear in the application.
 Features: Home, History, Setting, and Help buttons that are all ready to be hooked up to their respective pages. 
 
-# Total: 31.5 hours
+### 10/01/2020 (4hrs)
+Searching how to add swiping functionality to the side bar as well as if it's possible to create areas where touching does a different action than another section on the same widget. Starting on the routing of pages.
+
+# Total: 37.5 hours
