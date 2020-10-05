@@ -11,7 +11,6 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 
 ## Progress Reflection
-_Each team member should Reflect on the progress of the team to date. Where are things going particularly well? What lessons have been learned so far? What has been accomplished? It is particularly nice if you can include links to the major commits in github (e.g., “I wrote a cool feature (c06c6eb) that does the following…”)_
 
 **Kyler Kupres** - We have the very foundation of our app started although I feel that we need to add more specific tasks to the sprint so that we can follow things / distribute things better. I have started on the navigation drawer (https://github.com/stewajos/team-justice-in-alloc/issues/35#issue-712127294) and set up the inital email screen although it is very rough right now. I've learned that getting started is the hardest part of a project like this. 
 
@@ -20,7 +19,6 @@ _Each team member should Reflect on the progress of the team to date. Where are 
 **Joshua Stewart** -
 
 ## Problems Encountered
-Each team member should Comment on any significant problems with technical progress or group management. Have there been any substantial changes made to effort estimation and why?
 
 **Kyler Kupres** - Ran into some issues with touch gestures on the sidebar and just put it off as a side issue for now. We definitely do need to make sure to assign things equally and will do so for the next sprint. Effort estimation has been pretty close so far although I had to add some time later.
 
@@ -29,7 +27,6 @@ Each team member should Comment on any significant problems with technical progr
 **Joshua Stewart** -
 
 ## Projected Progress 
-_Each team member should reflect on any changes to the backlog (if any) for the next sprint. Once the team velocity is established (consult your velocity chart on ZenHub) this information should be used in planning sprint backlogs. Any major deviations from average velocity should be justified in the report. _
 
 **Kyler Kupres** - We do not really have a backlog right now as far as I'm aware. There are some changes that need to be made to the layout of what we have but that will be a new issue that I explain and bring up in our next meeting. We definitely could have been going much faster if the division of tasks was clearer.
 
@@ -38,7 +35,7 @@ _Each team member should reflect on any changes to the backlog (if any) for the 
 **Joshua Stewart** -
 
 ## Update of burn down chart
- Update your burndown chart according to the progress made and new effort estimates that you can make after the most recent experiences. 
+The burn chart is not entirely reflective of work done. Often items that were finished were not closed off right away, so our burn chart just looks like a steep cliff rather than a slope. There will be a better effort to close things out right away and stay as close as possible to the goal. 
 
 ## Teamwork Reflections
 **Kyler Kupres** - I had a decent amount of free-time and managed to get a good portion of the app minimally set up. I believe we could have worked better as a team together but the division of tasks just wasn't there. Now that we have the base for the features we need we will talk through and assign to strengths.
