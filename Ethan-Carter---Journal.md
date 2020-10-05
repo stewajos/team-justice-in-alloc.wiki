@@ -33,4 +33,13 @@ Prepared some notes and met with Dr. Byrnes and the team to go over progress, a 
 ### 09/23/2020 - 2.5 hours
 Added firebase to project, created a projalek account for it and shared it with the team. Made some presentation changes and presented the project to the class.
 
-# Total Time - 25 hours
+### 09/29/2020 - .75 hours
+Met with the team to go over the backlog and assign tasks to each other as well as organize them by sprint. 
+
+### 09/30/2020 - .5 hours
+Got the color scheme details to Kyler.
+
+### 10/4/2020 - 5 hours
+Got firebase and firestore functions running and connected it to the app. Updated the sprint report to reflect my work.
+
+# Total Time - 31.25 hours
