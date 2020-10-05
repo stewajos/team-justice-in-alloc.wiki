@@ -11,7 +11,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 
 ## Progress Reflection
-Each team member should Reflect on the progress of the team to date. Where are things going particularly well? What lessons have been learned so far? What has been accomplished? It is particularly nice if you can include links to the major commits in github (e.g., “I wrote a cool feature (c06c6eb) that does the following…”)
+_Each team member should Reflect on the progress of the team to date. Where are things going particularly well? What lessons have been learned so far? What has been accomplished? It is particularly nice if you can include links to the major commits in github (e.g., “I wrote a cool feature (c06c6eb) that does the following…”)_
 
 **Kyler Kupres** - 
 
@@ -29,7 +29,7 @@ Each team member should Comment on any significant problems with technical progr
 **Joshua Stewart** -
 
 ## Projected Progress 
-Each team member should reflect on any changes to the backlog (if any) for the next sprint. Once the team velocity is established (consult your velocity chart on ZenHub) this information should be used in planning sprint backlogs. Any major deviations from average velocity should be justified in the report. 
+_Each team member should reflect on any changes to the backlog (if any) for the next sprint. Once the team velocity is established (consult your velocity chart on ZenHub) this information should be used in planning sprint backlogs. Any major deviations from average velocity should be justified in the report. _
 
 **Kyler Kupres** - 
 
