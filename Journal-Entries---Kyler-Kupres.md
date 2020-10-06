@@ -38,4 +38,9 @@ Features: Home, History, Setting, and Help buttons that are all ready to be hook
 ### 10/01/2020 (4hrs)
 Searching how to add swiping functionality to the side bar as well as if it's possible to create areas where touching does a different action than another section on the same widget. Starting on the routing of pages.
 
-# Total: 37.5 hours
+### 10/06/2020 (5 hrs)
+Added multiple tasks for sprint 2 based on what we have
+Started working on the nav bar bugs (finished)
+Starting work on the history screen
+
+# Total: 42.5 hours
