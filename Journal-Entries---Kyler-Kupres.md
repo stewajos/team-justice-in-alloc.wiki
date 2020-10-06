@@ -39,6 +39,7 @@ Features: Home, History, Setting, and Help buttons that are all ready to be hook
 Searching how to add swiping functionality to the side bar as well as if it's possible to create areas where touching does a different action than another section on the same widget. Starting on the routing of pages.
 
 ### 10/06/2020 (5 hrs)
+Meeting with Dr. Byrnes
 Added multiple tasks for sprint 2 based on what we have
 Started working on the nav bar bugs (finished)
 Starting work on the history screen
