@@ -42,4 +42,10 @@ Got the color scheme details to Kyler.
 ### 10/4/2020 - 5 hours
 Got firebase and firestore functions running and connected it to the app. Updated the sprint report to reflect my work.
 
-# Total Time - 31.25 hours
+### 10/6/2020 - 2.5 hours
+Met with Dr. Byrnes, reworked our zenhub and project management to be more intuitive and friendly. Broke up tasks and set up better tracking. 
+
+### 10/11/2020 - 3.5 hours
+Added all base pages and routing between them, at the cost of undoing some previous merges. 
+
+# Total Time - 37.25 hours
