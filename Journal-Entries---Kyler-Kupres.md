@@ -44,4 +44,13 @@ Added multiple tasks for sprint 2 based on what we have
 Started working on the nav bar bugs (finished)
 Starting work on the history screen
 
-# Total: 42.5 hours
+### 10/09/2020 (5hrs)
+Worked with Ethan to get the new routing design in place
+Worked on the initial pages and what we want to do
+
+### 10/12/2020 (4hrs)
+Adding padding to the side nav bar to match the new design
+Creating the home page for the allocation creation
+Working on other pages as well
+
+# Total: 51.5 hours
