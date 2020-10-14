@@ -61,5 +61,7 @@ Worked on the Allocation page as well as the Home page, finished most of it incl
 - Set up similar to the desired UI
 - Deletion and addition to list work
 - Calculate button in place but not hooked up yet
+- Fixed overflow issues on the allocation page
+- Fixed focusing issues with the count textfield
 
 # Total: 57.5 hours
