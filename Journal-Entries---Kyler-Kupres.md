@@ -63,5 +63,6 @@ Worked on the Allocation page as well as the Home page, finished most of it incl
 - Calculate button in place but not hooked up yet
 - Fixed overflow issues on the allocation page
 - Fixed focusing issues with the count textfield
+- Added the history page including a list to populate with user history
 
 # Total: 57.5 hours
