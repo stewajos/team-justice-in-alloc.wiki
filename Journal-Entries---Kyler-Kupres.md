@@ -54,10 +54,12 @@ Creating the home page for the allocation creation
 Working on other pages as well
 
 ### 10/14/2020 (6hrs)
-Worked on the Allocation page, finished most of it including
+Worked on the Allocation page as well as the Home page, finished most of it including
 - List entries
 - Callbacks
 - AlertDialog for users to input names
 - Set up similar to the desired UI
+- Deletion and addition to list work
+- Calculate button in place but not hooked up yet
 
 # Total: 57.5 hours
