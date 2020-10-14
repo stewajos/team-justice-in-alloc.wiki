@@ -53,4 +53,11 @@ Adding padding to the side nav bar to match the new design
 Creating the home page for the allocation creation
 Working on other pages as well
 
-# Total: 51.5 hours
+### 10/14/2020 (6hrs)
+Worked on the Allocation page, finished most of it including
+- List entries
+- Callbacks
+- AlertDialog for users to input names
+- Set up similar to the desired UI
+
+# Total: 57.5 hours
