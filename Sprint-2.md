@@ -7,7 +7,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 **Ethan Carter** - 
 
-**Joshua Stewart** - 
+**Joshua Stewart** - Create the help page, and research/rough draft the Testing plan
 
 
 ## Progress Reflection
@@ -20,7 +20,7 @@ Home page - https://github.com/stewajos/team-justice-in-alloc/pull/63#issue-5034
 
 **Ethan Carter** - 
 
-**Joshua Stewart** - 
+**Joshua Stewart** - I made a great deal of progress on the testing plan but made little progress on the help page. 
 
 ## Problems Encountered
 
@@ -28,7 +28,7 @@ Home page - https://github.com/stewajos/team-justice-in-alloc/pull/63#issue-5034
 
 **Ethan Carter** - 
 
-**Joshua Stewart** - 
+**Joshua Stewart** - Never drafted a Test plan before but this is a bit more confusing than I thought. there weren't many references in this case for what I was doing so I had to make do with the resources I had. 
 
 ## Projected Progress 
 
@@ -36,7 +36,7 @@ Home page - https://github.com/stewajos/team-justice-in-alloc/pull/63#issue-5034
 
 **Ethan Carter** - 
 
-**Joshua Stewart** - 
+**Joshua Stewart** - The testing plan needs to be updated as well as the minor quality of life and UX improvements on the project. I will be taking on a bigger development role in the next sprint. 
 
 ## Update of burn down chart
 
@@ -46,6 +46,6 @@ Home page - https://github.com/stewajos/team-justice-in-alloc/pull/63#issue-5034
 
 **Ethan Carter** - 
 
-**Joshua Stewart** -  
+**Joshua Stewart** -  I really feel like being ill for a week really affected my progress and I ran into a variety of issues than impacted my team. I did my best to try to catch up on the work expected of me. 
 
 ## Conclusion 
