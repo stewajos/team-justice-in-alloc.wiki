@@ -20,7 +20,7 @@ prospectus meeting and new slack channel creation.
 read up on firebase documentation and get up to speed.
 
 ## **09/21/2020 (4hrs)**
-Worked on sorting out all my build issues. Set up Dart, Flutter and Java SDK, working on accepting android studio licenses. Recieved assistance from team members.
+Worked on sorting out all my build issues. Set up Dart, Flutter, and Java SDK, working on accepting android studio licenses. Received assistance from team members.
 
 ## **09/22/2020 (.75hrs)**
 met with Dr. Byrnes and the team to go over progress and get some feedback.
@@ -28,4 +28,18 @@ met with Dr. Byrnes and the team to go over progress and get some feedback.
 ## **09/29/2020 - (.75 hours)**
 Met with the team to go over the backlog and assign tasks to each other as well as organize them by sprint.
 
-**Total Hours: 15.75 **
+## **10/01/2020 - (4 hours)**
+Researched the feasibility of adding feedback to screens.
+
+## **10/03/2020 - (4 hours)**
+Went through Flutter tutorials.
+
+## **10/6/2020 - (2.5 hours)**
+Met with Dr. Byrnes, reworked our zenhub and project management to be more intuitive and friendly. Broke up tasks and set up better tracking.
+
+## **10/9/2020 - (7 hours)**
+Started drafting testing plans for the project 
+
+## **10/9/2020 - (7 hours)**
+
+**Total Hours: 31.50 **
