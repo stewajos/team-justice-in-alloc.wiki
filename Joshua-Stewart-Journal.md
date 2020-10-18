@@ -40,6 +40,10 @@ Met with Dr. Byrnes, reworked our zenhub and project management to be more intui
 ## **10/9/2020 - (7 hours)**
 Started drafting testing plans for the project 
 
-## **10/9/2020 - (7 hours)**
+## **10/10/2020  - 10/17/2020**
+Out due to illness
 
-**Total Hours: 31.50 **
+## **10/18/2020 - (5 hours)**
+Started building and running applications. Began the help page 
+
+**Total Hours: 36.50 **
