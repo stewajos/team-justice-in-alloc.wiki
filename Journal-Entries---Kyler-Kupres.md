@@ -65,4 +65,17 @@ Worked on the Allocation page as well as the Home page, finished most of it incl
 - Fixed focusing issues with the count textfield
 - Added the history page including a list to populate with user history
 
-# Total: 57.5 hours
+### 10/16/2020 (2hrs)
+- Testing on iphone just for confirmation
+- Worked on the allocation page a bit more
+- Added some styling updates
+
+### 10/18/2020 (4hrs)
+Working on sprint 2 report
+- Added padding to the allocation page
+- Added count text to the bottom of the list on the allocation page
+- Adding email viewing to the actual sidebar
+- Working on extra screens / colors
+- Cleaning up code 
+
+# Total: 63.5 hours
