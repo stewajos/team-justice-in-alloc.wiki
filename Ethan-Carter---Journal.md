@@ -48,4 +48,16 @@ Met with Dr. Byrnes, reworked our zenhub and project management to be more intui
 ### 10/11/2020 - 3.5 hours
 Added all base pages and routing between them, at the cost of undoing some previous merges. 
 
-# Total Time - 37.25 hours
+### 10/12/2020 - 2 hours
+Worked on some bugs with routing and deployment issues, started making settings page content
+
+### 10/14/2020 - 2 hours
+Kept working on the settings page, got stuck with some state items and passing values back and forth. 
+
+### 10/16/2020 - 1.5 hours
+Wrapped up settings page, put in a ticket for making a state manager in milestone 3. Started getting into firebase functions and getting those hooked up properly. 
+
+### 10/17/2020 - 1.5 hours
+Added some basic functions, made sure they work. Added a billing account (blaze plan).
+
+# Total Time - 44.25 hours
