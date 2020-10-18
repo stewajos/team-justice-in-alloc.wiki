@@ -1,4 +1,4 @@
-# Sprint 1 Report 
+# Sprint 2 Report 
 _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 
