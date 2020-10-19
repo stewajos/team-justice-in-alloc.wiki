@@ -60,4 +60,7 @@ Wrapped up settings page, put in a ticket for making a state manager in mileston
 ### 10/17/2020 - 1.5 hours
 Added some basic functions, made sure they work. Added a billing account (blaze plan).
 
-# Total Time - 44.25 hours
+### 10/18/2020 - 9.25 hours
+Added a report page, connected the form to a fire base function and sent filtered data to the report page for display. Created a report Model for future use, as wall as a mapping service for pulling jsons from an API in the future. 
+
+# Total Time - 53.5 hours
