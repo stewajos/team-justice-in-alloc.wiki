@@ -42,7 +42,7 @@ Home page - https://github.com/stewajos/team-justice-in-alloc/pull/63#issue-5034
 
 This sprint was pretty overloaded in comparison to the rest, which can be seen in the velocity chart. Overall it still follows more of a cliff format where some of the bigger tasks didn't get wrapped up until the end. 
 
-[img]()
+[img](https://github.com/stewajos/team-justice-in-alloc/blob/dev/burndowns/milestone2.png)
 
 ## Teamwork Reflections
 **Kyler Kupres** - Tried to do as much as I could on this as I really want to make progress. Assigned tasks to others although I feel that we should have been in communication a bit more than we were despite the progress we made. There were some fixes put in that did not have work items made and I should have done so in order to track everything as best as possible.
