@@ -10,7 +10,7 @@
 #### - [Kyler Kupres](https://github.com/stewajos/team-justice-in-alloc/wiki/Journal-Entries---Kyler-Kupres) 
 ### 5. Deliverables
 #### - [Sprint 1](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-1)
-#### - [Sprint 2](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-2) - [Sprint 2 Slides](https://docs.google.com/presentation/d/1dgrMO924wV-Sf_fYItm1cdfgL3rE_1Ye4A1sZhiAsJk/edit?usp=sharing)
+#### - [Sprint 2](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-2) - [Slides](https://docs.google.com/presentation/d/1dgrMO924wV-Sf_fYItm1cdfgL3rE_1Ye4A1sZhiAsJk/edit?usp=sharing)
 ### 6. [Links and Resources]()
 
 ## Project Summary
