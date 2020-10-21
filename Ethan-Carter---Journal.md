@@ -63,4 +63,10 @@ Added some basic functions, made sure they work. Added a billing account (blaze 
 ### 10/18/2020 - 9.25 hours
 Added a report page, connected the form to a fire base function and sent filtered data to the report page for display. Created a report Model for future use, as wall as a mapping service for pulling jsons from an API in the future. 
 
-# Total Time - 53.5 hours
+### 10/19/2020 - 2.25 hours
+Worked on deploying to web before presentations, ran into firebase versioning issues.
+
+### 10/21/2020 - 2.5 hours
+Had a small update with Dr. Byrnes, went over Sprint 3 with Kyler and added tasks, figured out firebase versioning for web deployments. Make sure all your imports are coming from the same firebase version!!! And you need to manually import each service that you intend to use. Updated meeting documents, deployed web version, and made a google form for people to record issues they met. 
+
+# Total Time - 58.25 hours
