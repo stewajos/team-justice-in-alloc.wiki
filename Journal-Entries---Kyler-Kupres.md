@@ -78,4 +78,9 @@ Working on sprint 2 report
 - Working on extra screens / colors
 - Cleaning up code 
 
-# Total: 63.5 hours
+### 10/23/2020 (8hrs)
+- Added the provider plugin and changed everything around to use it properly (Large overhaul)
+- Working on the history functionality using SharedPreferences
+- Working on styling
+
+# Total: 71.5 hours
