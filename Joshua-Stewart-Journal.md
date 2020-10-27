@@ -46,4 +46,10 @@ Out due to illness
 ## **10/18/2020 - (5 hours)**
 Started building and running applications. Began the help page 
 
-**Total Hours: 36.50 **
+## **10/26/2020 - (5 hours)**
+Continued help page work. 
+
+## **10/27/2020 - (5 hours)**
+Continued help page work. PDF creation 
+
+**Total Hours: 41.50 **
