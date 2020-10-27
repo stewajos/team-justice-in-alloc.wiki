@@ -69,4 +69,16 @@ Worked on deploying to web before presentations, ran into firebase versioning is
 ### 10/21/2020 - 2.5 hours
 Had a small update with Dr. Byrnes, went over Sprint 3 with Kyler and added tasks, figured out firebase versioning for web deployments. Make sure all your imports are coming from the same firebase version!!! And you need to manually import each service that you intend to use. Updated meeting documents, deployed web version, and made a google form for people to record issues they met. 
 
-# Total Time - 58.25 hours
+### 10/22/2020 - 1 hour
+Got firebase data posting ahead of our meeting with Dr. Byrnes
+
+### 10/23/2020 - 2 hours
+Did some PR reviews for Kyler and merged the history functionality with my own backend changes, this took awhile. Gotta rebase next time. Had a capstone meeting with Dr. Byrnes (moved from Tuesday to Friday for this iteration) where we covered a broad range of topics.
+
+### 10/26/2020 - 1 hour
+Ran a flutter deploy and ironed out a few bugs. New features and bug fixes have been pushed to staging. 
+
+### 10/27/2020 - 3 hours
+Setup our email services with MailGun, met with Dr. Byrnes to go over the project lifecycle and his first steps to getting an MSA and SoW setup for later parties. Had a team meeting to go over our major objectives and get all milestone tasks assigned. Should have happened last week, but midterms were blocking us. 
+
+# Total Time - 65.25 hours
