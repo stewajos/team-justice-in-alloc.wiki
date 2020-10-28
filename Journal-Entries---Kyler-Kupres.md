@@ -83,4 +83,8 @@ Working on sprint 2 report
 - Working on the history functionality using SharedPreferences
 - Working on styling
 
-# Total: 71.5 hours
+### 10/27/2020 (4hrs)
+- Added saving and loading to the sharedPrefs. This loads every history item run on a device regardless of the email entered
+- Added provider functions
+
+# Total: 75.5 hours
