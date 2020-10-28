@@ -78,7 +78,7 @@ Did some PR reviews for Kyler and merged the history functionality with my own b
 ### 10/26/2020 - 1 hour
 Ran a flutter deploy and ironed out a few bugs. New features and bug fixes have been pushed to staging. 
 
-### 10/27/2020 - 3 hours
+### 10/27/2020 - 3.5 hours
 Setup our email services with MailGun, met with Dr. Byrnes to go over the project lifecycle and his first steps to getting an MSA and SoW setup for later parties. Had a team meeting to go over our major objectives and get all milestone tasks assigned. Should have happened last week, but midterms were blocking us. 
 
-# Total Time - 65.25 hours
+# Total Time - 65.75 hours
