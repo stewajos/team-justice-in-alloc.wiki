@@ -11,7 +11,7 @@
 ### 5. Deliverables
 #### - [Sprint 1](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-1)
 #### - [Sprint 2](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-2) - [Slides](https://docs.google.com/presentation/d/1dgrMO924wV-Sf_fYItm1cdfgL3rE_1Ye4A1sZhiAsJk/edit?usp=sharing)
-#### - [Sprint 3]()
+#### - [Sprint 3](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-3)
 ### 6. [Links and Resources]()
 
 ## Project Summary
