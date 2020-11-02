@@ -5,7 +5,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 ## Intended Progress 
 **Kyler Kupres** - 
 
-**Ethan Carter** - 
+**Ethan Carter** - I intended to have all basic functionality working by the end of this sprint. This includes sending an email with a pdf attachment when the continue button is selected. This would conclude the end of our major development cycles, and the rest of the roadmap is testing and reach goals. 
 
 **Joshua Stewart** - This sprint I wanted to start/finish the help page as well as complete code for a pdf generator.
 
@@ -13,7 +13,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 **Kyler Kupres** - 
 
-**Ethan Carter** - 
+**Ethan Carter** - I completed the emailing portion and a bunch of bug updates. Kept sending out forms for feedback.
 
 **Joshua Stewart** - I completed the PDF generator code and have made some progress on the Help page. I have also looked into completing the test plan.
 
@@ -21,7 +21,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 **Kyler Kupres** -  
 
-**Ethan Carter** - 
+**Ethan Carter** - I ran into some issues with the first email generator, ended up using a 3rd party tech not included in the feasibility report. To keep track of API keys, I stored them remotely in firebase and call them as needed. 
 
 **Joshua Stewart** - The help page is not quite complete but just need a little technical guidance from the team.
 
@@ -29,7 +29,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 **Kyler Kupres** - 
 
-**Ethan Carter** - 
+**Ethan Carter** - I intend to refactor a bunch of our code for readability and MVC guidelines, add some Documentation and get some lifecycle goals completed like CI/CD pipelines. 
 
 **Joshua Stewart** - 
 
@@ -42,8 +42,9 @@ Sprint 3 was an excellent sprint for us, and the burndown chart reflects the eff
 ## Teamwork Reflections
 **Kyler Kupres** - 
 
-**Ethan Carter** - 
+**Ethan Carter** - We managed to schedule an early meeting to map our projections, but added a follow up meeting to check in on that. This helped us all stay on track with regular work. 
 
-**Joshua Stewart** -  We worked extremely well this sprint and were able to complete much work.
+**Joshua Stewart** - We worked extremely well this sprint and were able to complete much work.
 
 ## Conclusion 
+This has been our best sprint yet. Some of this is due to there being a better set up and flow, some of it is that hours were more spread out between individuals, and lastly the sprint was not overloaded with lofty goals like an early MVP. 
