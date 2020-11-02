@@ -7,7 +7,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 **Ethan Carter** - 
 
-**Joshua Stewart** - 
+**Joshua Stewart** - This sprint I wanted to start/finish the help page as well as complete code for a pdf generator.
 
 ## Progress Reflection
 
@@ -15,7 +15,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 **Ethan Carter** - 
 
-**Joshua Stewart** - 
+**Joshua Stewart** - I completed the PDF generator code and have made some progress on the Help page. I have also looked into completing the test plan.
 
 ## Problems Encountered
 
@@ -23,7 +23,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 **Ethan Carter** - 
 
-**Joshua Stewart** - 
+**Joshua Stewart** - The help page is not quite complete but just need a little technical guidance from the team.
 
 ## Projected Progress 
 
@@ -44,6 +44,6 @@ Sprint 3 was an excellent sprint for us, and the burndown chart reflects the eff
 
 **Ethan Carter** - 
 
-**Joshua Stewart** -  
+**Joshua Stewart** -  We worked extremely well this sprint and were able to complete much work.
 
 ## Conclusion 
