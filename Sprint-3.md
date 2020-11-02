@@ -35,9 +35,9 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 ## Update of burn down chart
 
-This sprint was pretty overloaded in comparison to the rest, which can be seen in the velocity chart. Overall it still follows more of a cliff format where some of the bigger tasks didn't get wrapped up until the end. 
+Sprint 3 was an excellent sprint for us, and the burndown chart reflects the effort and progress made during this time. We could only achieve this by everyone putting in the time to get tasks done in a meaningful way. 
 
-[img](https://github.com/stewajos/team-justice-in-alloc/blob/dev/burndowns/milestone2.png)
+[img](https://github.com/stewajos/team-justice-in-alloc/blob/dev/burndowns/milestone3.png)
 
 ## Teamwork Reflections
 **Kyler Kupres** - 
