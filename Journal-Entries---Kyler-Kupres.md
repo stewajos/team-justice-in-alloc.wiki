@@ -89,4 +89,8 @@ Working on sprint 2 report
 - Stylized the allocation page some more
 - Stylized the history page some more
 
+### 11/05/2020 (6hrs)
+- Completely redesigned the history page to use actual models and will now save/load the data via json in sharedpreferences
+- Added screen to see the list of selections attached to the history 
+
 # Total: 75.5 hours
