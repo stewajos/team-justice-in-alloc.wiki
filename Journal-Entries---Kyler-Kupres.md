@@ -107,4 +107,4 @@ Working on sprint 2 report
 - Data will now clear as it should when either the back button or the submit button are hit on the allocation page
 - Switched over the hashkey (need to check on this)
 
-# Total: 82.5 hours
+# Total: 86.5 hours
