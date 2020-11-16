@@ -93,4 +93,13 @@ Working on sprint 2 report
 - Completely redesigned the history page to use actual models and will now save/load the data via json in sharedpreferences
 - Added screen to see the list of selections attached to the history 
 
-# Total: 75.5 hours
+### 11/12/2020 (4hrs)
+- Spent time looking into the Firebase implementation on iOS - did not fix yet
+- Meeting
+- Worked on a few UX changes
+
+### 11/15/2020 (3hrs)
+- Looked into Android Store deployment and how to properly prepare our app
+- Didn't accomplish as much as I had hoped due to other projects which is on me
+
+# Total: 82.5 hours
