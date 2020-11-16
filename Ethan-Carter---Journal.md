@@ -81,4 +81,25 @@ Ran a flutter deploy and ironed out a few bugs. New features and bug fixes have 
 ### 10/27/2020 - 4.75 hours
 Setup our email services with MailGun, met with Dr. Byrnes to go over the project lifecycle and his first steps to getting an MSA and SoW setup for later parties. Had a team meeting to go over our major objectives and get all milestone tasks assigned. Should have happened last week, but midterms were blocking us. Added hashing functionality to push unique hash codes to the db.
 
-# Total Time - 67.00 hours
+### 11/01/2020 - 2 hours
+Wrapped up our Sprint 3 report, finished and deployed email validation on the backend and frontend.
+
+### 11/03/2020 - .5 hours
+Met with Dr. Byrnes and did some documentation. 
+
+### 11/04/2020 - 2.5 hours
+Merged PDF and email services so that emails can contain attachments that we generate. Fixed an email validation bug.
+
+### 11/05/2020 - 4 hours
+Did some PR Reviews, met with Kyler and Josh and we went over tasks and the roadmap for Sprint 4. Got started on some of my tasks. 
+
+### 11/11/2020 - 1 hours
+Ran some people through the app and got some feedback. Verified their issues on my end. Added these issues as bug requests. 
+
+### 11/12/2020 - 1 hour
+Finished the FAQ getter in the DB Service for the help page. 
+
+### 11/13/2020 - 2 hours
+Worked on adding CI/CD
+
+# Total Time - 80.00 hours
