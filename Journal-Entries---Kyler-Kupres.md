@@ -102,4 +102,9 @@ Working on sprint 2 report
 - Looked into Android Store deployment and how to properly prepare our app
 - Didn't accomplish as much as I had hoped due to other projects which is on me
 
+### 11/16/2020 (4hrs)
+- Added the theme page and switched everything over to the primary color. This is now easily controllable
+- Data will now clear as it should when either the back button or the submit button are hit on the allocation page
+- Switched over the hashkey (need to check on this)
+
 # Total: 82.5 hours
