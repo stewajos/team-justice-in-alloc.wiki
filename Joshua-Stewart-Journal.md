@@ -52,4 +52,16 @@ Continued help page work.
 ## **10/27/2020 - (5 hours)**
 Continued help page work. PDF creation 
 
-**Total Hours: 41.50 **
+## **10/30/2020 - (5 hours)**
+worked on the Test plan research and development portion of the document 
+
+## **11/2/2020 - (4 hours)**
+Worked on the help page. Added FAQ and Patch Notes headers.
+
+## **11/5/2020 - (4 hours)**
+Continuation of help page discussions with team members about how the project is going and when we should go over the test plan document 
+
+## **11/10/2020 - (4.5 hours)**
+researched firebase connectivity for data pulls 
+
+**Total Hours: 58.50 **
