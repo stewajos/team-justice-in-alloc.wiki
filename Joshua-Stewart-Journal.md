@@ -64,4 +64,9 @@ Continuation of help page discussions with team members about how the project is
 ## **11/10/2020 - (4.5 hours)**
 researched firebase connectivity for data pulls 
 
-**Total Hours: 58.50 **
+## **11/13/2020 - (4 hours)**
+met with Ethan about what direction the help page is going. started Development on cards
+
+## **11/16/2020 - (5 hours)**
+Worked on the help page and Test plan. Completed UI changes for the help pages to display cards but not yet populated. Inputted some information not previously used. 
+**Total Hours: 67.00 **
