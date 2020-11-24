@@ -112,4 +112,4 @@ Working on sprint 2 report
 - Started to get the application ready to be deployed to Android
 - Created and took tasks for myself
 
-# Total: 86.5 hours
+# Total: 90.5 hours
