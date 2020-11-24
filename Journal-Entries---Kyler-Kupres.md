@@ -107,4 +107,9 @@ Working on sprint 2 report
 - Data will now clear as it should when either the back button or the submit button are hit on the allocation page
 - Switched over the hashkey (need to check on this)
 
+### 11/23/2020 (4hrs)
+- Added the ability to close the keyboard when tapping outside of text boxes
+- Started to get the application ready to be deployed to Android
+- Created and took tasks for myself
+
 # Total: 86.5 hours
