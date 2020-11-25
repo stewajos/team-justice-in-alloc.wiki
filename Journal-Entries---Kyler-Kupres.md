@@ -112,4 +112,9 @@ Working on sprint 2 report
 - Started to get the application ready to be deployed to Android
 - Created and took tasks for myself
 
-# Total: 90.5 hours
+### 11/24/2020 (3hrs)
+- Created a simplistic icon for the app
+- Added flutter_launcher_icons to pubspec in order to generate icons
+- Tested clearing of data (one of the work items)
+
+# Total: 93.5 hours
