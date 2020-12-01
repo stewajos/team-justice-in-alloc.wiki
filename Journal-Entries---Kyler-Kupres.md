@@ -117,4 +117,10 @@ Working on sprint 2 report
 - Added flutter_launcher_icons to pubspec in order to generate icons
 - Tested clearing of data (one of the work items)
 
-# Total: 93.5 hours
+### 12/01/2020 (4hrs)
+- Uploaded application package to Play Store
+- Waiting for Google Approval
+- Fixed a few bugs
+- Closed work items / added more
+
+# Total: 97.5 hours
