@@ -35,9 +35,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 ## Update of burn down chart
 
-Sprint 3 was an excellent sprint for us, and the burndown chart reflects the effort and progress made during this time. We could only achieve this by everyone putting in the time to get tasks done in a meaningful way. 
 
-[img](https://github.com/stewajos/team-justice-in-alloc/blob/dev/burndowns/milestone3.png)
 
 ## Teamwork Reflections
 **Kyler Kupres** - We had some staffing issues and blocked tasks as well as meeting issues. Otherwise, I believe we did as best we could and will prepare all documents for a solid handoff.
