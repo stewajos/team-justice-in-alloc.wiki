@@ -1,35 +1,35 @@
-# Sprint 3 Report 
+# Sprint 5 Report 
 _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 
 ## Intended Progress 
-**Kyler Kupres** - I wanted to get the shared preferences history all working. I also wanted to clean up the UI a bit more and make sure that the others were getting their fair share of the work load. 
+**Kyler Kupres** - 
 
-**Ethan Carter** - I intended to have all basic functionality working by the end of this sprint. This includes sending an email with a pdf attachment when the continue button is selected. This would conclude the end of our major development cycles, and the rest of the roadmap is testing and reach goals. 
-
-**Joshua Stewart** - This sprint I wanted to start/finish the help page as well as complete code for a pdf generator.
+**Ethan Carter** - 
+**Joshua Stewart** -
 
 ## Progress Reflection
 
-**Kyler Kupres** - Took care of the history functionality and made sure that the provider plugin we were using is set up across the app correctly. Worked on UI changes and general QoL changes. 
+**Kyler Kupres** - 
 
-**Ethan Carter** - I completed the emailing portion and a bunch of bug updates. Kept sending out forms for feedback.
+**Ethan Carter** -
 
-**Joshua Stewart** - I completed the PDF generator code and have made some progress on the Help page. I have also looked into completing the test plan.
+**Joshua Stewart** - 
 
 ## Problems Encountered
 
-**Kyler Kupres** -  Nothing really, although there was an issue where the history was not properly saving the data that I wanted. This was all solved. 
+**Kyler Kupres** -  
 
-**Ethan Carter** - I ran into some issues with the first email generator, ended up using a 3rd party tech not included in the feasibility report. To keep track of API keys, I stored them remotely in firebase and call them as needed. 
+**Ethan Carter** - 
 
-**Joshua Stewart** - The help page is not quite complete but just need a little technical guidance from the team.
+
+**Joshua Stewart** - 
 
 ## Projected Progress 
 
-**Kyler Kupres** - I want to make sure that the history page works on iOS as well as Android and web. I also want to make sure that the other pages match the UI with the others. Need to work on color theming 
+**Kyler Kupres** - 
 
-**Ethan Carter** - I intend to refactor a bunch of our code for readability and MVC guidelines, add some Documentation and get some lifecycle goals completed like CI/CD pipelines. 
+**Ethan Carter** - 
 
 **Joshua Stewart** - 
 
