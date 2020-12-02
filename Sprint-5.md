@@ -3,7 +3,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 
 ## Intended Progress 
-**Kyler Kupres** - 
+**Kyler Kupres** - I was hoping to finish up as many of the bugs / app issues as possible but did not do as much as I had hoped. I planned on deploying this app to the Google Play store and also intended on having all primary functionality fully working.
 
 **Ethan Carter** - 
 
@@ -11,7 +11,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 ## Progress Reflection
 
-**Kyler Kupres** - 
+**Kyler Kupres** - I did manage to deploy to the Google Play store and it is currently under review. I fixed a few bugs with data not resetting / overflow and design issues. Fixed the hashkey to match the database. Also tested application on Tablets and created temporary app icons. 
 
 **Ethan Carter** -
 
@@ -19,16 +19,15 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 ## Problems Encountered
 
-**Kyler Kupres** -  
+**Kyler Kupres** -  Android takes awhile to approve applications so it may take awhile to actually get it on the store. We had a few blocking tasks that I probably could have helped with and didn't. Ran into time issues with work and other classes.
 
 **Ethan Carter** - 
-
 
 **Joshua Stewart** - 
 
 ## Projected Progress 
 
-**Kyler Kupres** - 
+**Kyler Kupres** - I am going to try my best to fix what we can and then document everything as best we can for someone else to take over after we hand the code over. Working on any documents for Dr. Byrnes and for the class in general. Final report and everything else. 
 
 **Ethan Carter** - 
 
