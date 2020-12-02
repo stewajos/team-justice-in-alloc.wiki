@@ -40,11 +40,10 @@ Sprint 3 was an excellent sprint for us, and the burndown chart reflects the eff
 [img](https://github.com/stewajos/team-justice-in-alloc/blob/dev/burndowns/milestone3.png)
 
 ## Teamwork Reflections
-**Kyler Kupres** - I think that this sprint went much better than the others. We had a good amount of work divided between us and it was all equally done. 
+**Kyler Kupres** - We had some staffing issues and blocked tasks as well as meeting issues. Otherwise, I believe we did as best we could and will prepare all documents for a solid handoff.
 
-**Ethan Carter** - We managed to schedule an early meeting to map our projections, but added a follow up meeting to check in on that. This helped us all stay on track with regular work. 
+**Ethan Carter** - 
 
-**Joshua Stewart** - We worked extremely well this sprint and were able to complete much work.
+**Joshua Stewart** - 
 
 ## Conclusion 
-This has been our best sprint yet. Some of this is due to there being a better set up and flow, some of it is that hours were more spread out between individuals, and lastly the sprint was not overloaded with lofty goals like an early MVP. 
