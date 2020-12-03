@@ -102,4 +102,13 @@ Finished the FAQ getter in the DB Service for the help page.
 ### 11/13/2020 - 2 hours
 Worked on adding CI/CD
 
-# Total Time - 80.00 hours
+### 12/1/2020 - .5 hours
+Met with Dr. Byrnes to go over end of project expectations.
+
+## 12/2/2020 - 1.5 hours
+Met with Kyler, we restructured our Kanban and setup end of project tasks, as well as finished some bug issues. Got started on unit testing. 
+
+## 12/3/2020 - 3.5 hours
+Wrote some unit tests, and explored attachment and database testing. This is harder to implement, so we may put in only 1 test for each of these to show that they work. This also bring up the issue of firebase rules, which will need to be updated promptly to only allow access given the content of data (we don't have a user system).
+
+# Total Time - 85.50 hours
