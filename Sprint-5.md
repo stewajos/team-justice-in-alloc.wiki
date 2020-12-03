@@ -35,7 +35,7 @@ _Prepared by: Kyler Kupres, Ethan Carter, Joshua Stewart_
 
 ## Update of burn down chart
 The burndown chart has been trimmed after after a meeting with Dr. Byrnes on Dec. 1. However, while we had a plan for writing test cases, they were not tackled during the sprint time. This might have been due to just a general lack of communication, as well as the time crunch of all our other classes. 
-[image]()
+[img](https://github.com/stewajos/team-justice-in-alloc/blob/dev/burndowns/milestone5.png)
 
 
 ## Teamwork Reflections
