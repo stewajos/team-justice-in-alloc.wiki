@@ -123,4 +123,10 @@ Working on sprint 2 report
 - Fixed a few bugs
 - Closed work items / added more
 
-# Total: 97.5 hours
+### 12/03/2020 (5hrs)
+- Worked on the generated pdf
+- pdf now displays all needed data from the provider
+- Tested email service multiple times with new pdf file
+- A lot of time spend studying the pdf service
+
+# Total: 102.5 hours
