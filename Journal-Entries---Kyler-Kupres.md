@@ -129,4 +129,9 @@ Working on sprint 2 report
 - Tested email service multiple times with new pdf file
 - A lot of time spend studying the pdf service
 
-# Total: 102.5 hours
+### 12/06/2020 (2hrs)
+- Updated the application on Google Play store
+- App was approved! It is on the store :) 
+- Working on final reporting stuff
+
+# Total: 104.5 hours
