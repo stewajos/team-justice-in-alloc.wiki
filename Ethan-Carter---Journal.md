@@ -102,13 +102,22 @@ Finished the FAQ getter in the DB Service for the help page.
 ### 11/13/2020 - 2 hours
 Worked on adding CI/CD
 
+### 11/20/2020 - 12/1/2020
+Out with a mild cold and simultaneous lower back injury.
+
 ### 12/1/2020 - .5 hours
 Met with Dr. Byrnes to go over end of project expectations.
 
-## 12/2/2020 - 1.5 hours
+### 12/2/2020 - 1.5 hours
 Met with Kyler, we restructured our Kanban and setup end of project tasks, as well as finished some bug issues. Got started on unit testing. 
 
-## 12/3/2020 - 3.5 hours
+### 12/3/2020 - 3.5 hours
 Wrote some unit tests, and explored attachment and database testing. This is harder to implement, so we may put in only 1 test for each of these to show that they work. This also bring up the issue of firebase rules, which will need to be updated promptly to only allow access given the content of data (we don't have a user system).
 
-# Total Time - 85.50 hours
+### 12/4/2020 - 4.5 hours
+Built up a mostly working pipeline for android deploys with Github Actions. There's a lot of trial and error, but it's made more annoying that I am not the owner of the main repository, and must fork to include updated commits from the team. 
+
+### 12/6/2020 - 3 hours
+Began implementing a hotfix for a minor issue on the email entry page (make it skip if an email exists), and prepared the abstract statement for the team. 
+
+# Total Time - 93.00 hours
