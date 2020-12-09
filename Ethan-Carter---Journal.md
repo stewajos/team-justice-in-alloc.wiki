@@ -120,4 +120,10 @@ Built up a mostly working pipeline for android deploys with Github Actions. Ther
 ### 12/6/2020 - 3 hours
 Began implementing a hotfix for a minor issue on the email entry page (make it skip if an email exists), and prepared the abstract statement for the team. 
 
-# Total Time - 93.00 hours
+### 12/7/2020 - 1.5 hours
+Worked on the pipeline issues. Still running into issues building out a bundle due to issues with keytool. May need Kyler's help on this. 
+
+### 12/8/2020 - 4.5 hours
+Had a meeting with Dr. Byrnes where we went over the last few things that are needed, and transferred billing over to his name. Setup a namecheap domain for extended emailing services, updated DNS records and am still waiting for those to propagate before continuing. Prepared some code to test and push once the email service is online. Continued looking into issues with the pipeline bundling, may have to do only apks for now.
+
+# Total Time - 98.50 hours
