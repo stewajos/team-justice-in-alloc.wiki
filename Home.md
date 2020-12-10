@@ -14,6 +14,7 @@
 #### - [Sprint 3](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-3)
 #### - Sprint 4 - [Slides](https://docs.google.com/presentation/d/18VkEsVoU0TI8lj-kcN2GZdFGJvR6FlSCfexKaB4t3aQ/edit?usp=sharing)
 #### - [Sprint 5](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-5)
+#### - [Final Presentation Slides](https://docs.google.com/presentation/d/1FzjSsSavyll1WxiArcdQ2FaUEybXjF3jo5jbd4MkYfw/edit?usp=sharing)
 ### 6. [Links and Resources]()
 
 ## Project Summary
