@@ -69,4 +69,21 @@ met with Ethan about what direction the help page is going. started Development 
 
 ## **11/16/2020 - (5 hours)**
 Worked on the help page and Test plan. Completed UI changes for the help pages to display cards but not yet populated. Inputted some information not previously used. 
-**Total Hours: 67.00 **
+
+## **11/20/2020 - (5 hours)**
+Worked on the help page and updated some of the layouts. 
+
+## **11/23/2020 - (5 hours)**
+Finished Test plan
+
+## **11/28/2020 - (5 hours)**
+Reformatted the code for the Help page to allow the next user to pick up more easily 
+
+## **12/2/2020 - (2 hours)**
+Made adjustments to test plan for documentation purposes 
+
+## **12/8/2020 - (2 hours)**
+Meeting with Dr.Byrnes and Ethan on the next steps for the project. 
+
+
+**Total Hours: 87.00 **
