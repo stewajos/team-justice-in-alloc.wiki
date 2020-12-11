@@ -15,6 +15,8 @@
 #### - Sprint 4 - [Slides](https://docs.google.com/presentation/d/18VkEsVoU0TI8lj-kcN2GZdFGJvR6FlSCfexKaB4t3aQ/edit?usp=sharing)
 #### - [Sprint 5](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-5)
 #### - [Final Presentation Slides](https://docs.google.com/presentation/d/1FzjSsSavyll1WxiArcdQ2FaUEybXjF3jo5jbd4MkYfw/edit?usp=sharing)
+#### - [Lightning Talk Video] (https://drive.google.com/file/d/1ORpcUjJUS3QR7A9tRXiA8ryKXAoA1IFN/view?usp=sharing)
+#### - [Lightning Talk Slides] (https://docs.google.com/presentation/d/1A5FhbEcEfDhBv6B9ujVDjwIlFRzTcmEtUqL8y0uTUcI/edit?usp=sharing)
 ### 6. [Links and Resources]()
 
 ## Project Summary
