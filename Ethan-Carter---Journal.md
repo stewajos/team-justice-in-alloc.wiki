@@ -126,4 +126,10 @@ Worked on the pipeline issues. Still running into issues building out a bundle d
 ### 12/8/2020 - 4.5 hours
 Had a meeting with Dr. Byrnes where we went over the last few things that are needed, and transferred billing over to his name. Setup a namecheap domain for extended emailing services, updated DNS records and am still waiting for those to propagate before continuing. Prepared some code to test and push once the email service is online. Continued looking into issues with the pipeline bundling, may have to do only apks for now.
 
-# Total Time - 98.50 hours
+### 12/9/2020 - 2 hours
+Worked on the final presentation and getting resources buttoned up from the team. 
+
+### 12/11/2020 - 2 hours
+Resolved DNS issues with the domain, and updated the emailing service to utilize it. This finished the last major requirement, which is to be able to send emails to any valid email.
+
+# Total Time - 102.50 hours
