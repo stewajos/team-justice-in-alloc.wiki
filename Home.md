@@ -70,11 +70,38 @@ To encrypt jsons and convert them into a hashkey, we used crypt. It's a neat plu
 
 ***
 
-#### Principle x: DESCRIPT
+#### Principle 1: PUBLIC
+_1.2 Avoid Harm_
+The intent and use of this app was set by our sponsor, and so as to avoid harm we stuck to those specifications as closely as possible. 
 
-_x.xx Full name_
+_1.4 Be fair and take action not to discriminate._
+The purpose of our app is purely this. To avoid discrimination, we apply a purely random chance of selection being applied to a pool of individuals selected by the user.
 
-Description
+_1.6 Respect confidentiality_
+To respect the privacy of our users, we do not take, ask or store any identifiable information, besides an email. This email is only used to send the results to them, and is not stored in our database. 
+
+_1.7 Honor Confidentiality_
+To honor the privacy of our users, we do not take or store any identifiable information. The contents of their locally saved lists are run through a one-way hash before our database receives them, ensuring that we cannot discern them based on the information.
+
+#### Principle 2: Professional Responsibilities
+_2.1 Strive to achieve high quality in both the processes and products of professional work._
+Before changes can be pushed to our end product, we require it to go through a testing phase where another developer must test it locally, and approve it. 
+
+_2.3 Know and respect existing rules pertaining to professional work._
+To ensure the progress of our work, we developed with an AGILE mindset in mind. This comes with all it's requirements and rules. While it was strange at first, we quickly adapted and implemented it with great effect. 
+
+_2.9 Design and implement systems that are robustly and usably secure_
+In consideration of our specifications and needs around privacy, we first designed an architecture that can answer the problems posed; namely we foresaw that allocation results should be verifiable without storing personal information and designed a solution around that. 
+
+#### Principle 3: PUBLIC
+_3.4 Articulate, apply, and support policies and processes that reflect the principles of the Code._
+At every point of decision we made an effort to prioritize security and confidentiality. 
+
+_3.5 Create opportunities for members of the organization or group to grow as professionals._
+Through multiple meetings we set up a strong relationship with our sponsor, ending with a possible extension of future work and consultancies. Beyond the scope of our project we were able gain valuable experience by offering advice on how to search for talent and continuing the work we started. 
+
+_3.7 Recognize and take special care of systems that become integrated into the infrastructure of society._
+We understand that the implications this software can have on society, that based on the random allocation some could live and others could die. Our main responsibility was to insure that this system does not promise a solution while being vulnerable to low skill attacks. This necessitated the need for results that are verifiable, traceable and tamper evident, such that a grieving party could know and understand how the choice was made, as cruel as it may be. 
 
 ### Teamwork Reflection 
 
