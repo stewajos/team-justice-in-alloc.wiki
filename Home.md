@@ -24,7 +24,24 @@ Description
 
 ***
 
-Kuler, would you mind writing this portion?
+We decided to go with Flutter for this project due to the abilities it provides. Being able to program for the Android, iOS, and experimental Web platforms all at once meant that we could develop an application that could fit any need our sponsor / users would want. This is not without flaws as there are some aspects of it that take away from the personality we could have added if we developed for each separately. 
+
+One such issue is the scaling from mobile to web. The web functionality in Flutter is still a bit rough and there was likely a way to customize it to look better, but you can see from this photo that the experience is very stretched out:
+
+https://projalek.com/#/
+
+![](https://user-images.githubusercontent.com/24738900/102398046-c3647e80-3fac-11eb-9eea-0514ed398d01.PNG)
+
+
+
+
+
+Compared to the mobile version shown here:
+
+![](https://user-images.githubusercontent.com/24738900/102398499-5ac9d180-3fad-11eb-8c42-883aaa9fd74e.PNG)
+
+
+The plugins used will be explained later, but we essentially used provider states in order to maintain all of the data we needed for this application. The history section of the application uses Shared Preferences to store a list of history models with data from the provider and is then loaded back into the application when the history page is loaded. It is an easy and efficient way to store the data that only goes away when the application is uninstalled. We did things this way because we did not want users to have the ability to delete the history of a run and then run the application again to get different results. The main development challenge of this application is that we wanted to avoid storing as much personal data as possible. 
 
 ### Firebase Development
 
