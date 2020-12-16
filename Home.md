@@ -31,11 +31,7 @@ Given this, we designed an architecture for the process that anonymized the data
 
 The process starts with a user entering their email, which is saved locally to the device. They can either start a new allocation, look at their history of transactions, change their email in the settings, ~~or look for common questions on the help screen~~(this function was planned, but not yet implemented). 
 
-![app images]()
-
 A transaction takes the amount of supply, the recipients and that's it. Everything else is done in the background. A function request is first sent to the Firebase Functions server, which will respond with a selection list and a timestamp. This timestamp and selection is added to their initial process, and the view will transition to the results screen. The information is then is anonymized with a one-way hash and sent to the database. This information is stored using the provider, and exiting the results screen queues a pdf generator on the local device which will be attached to an email. 
-
-![code images]()
 
 The rest of the screens are fairly simple. The history view allows the user to see their previous runs which are stored using the provider. Should they change phones, the data won't transfer, which is why it's important to save those PDFs somewhere safe. The settings screen only changes a single provider variable, so there isn't much to talk about there. 
 
