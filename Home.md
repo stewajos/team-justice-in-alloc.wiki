@@ -146,3 +146,4 @@ something something, bad
  * Communicate and start early. You can't start early enough. _- E.C._
  * Plugins plugins plugins. Don't reinvent the wheel. _- E.C._
  * Break down your tasks into the simplest components. Going to integrate a plugin? Add it to your dependencies, try and run it. Find it's simplest function and try and implement, even if that's not what you were intending to use it for. _- E.C._
+ * If you're not sure how to work with the team, start by doing the things nobody else wants to do. It's not always much, but they'll really appreciate you. This works for things that are not coding too. _- E.C._
