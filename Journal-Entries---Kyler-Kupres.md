@@ -134,4 +134,8 @@ Working on sprint 2 report
 - App was approved! It is on the store :) 
 - Working on final reporting stuff
 
-# Total: 104.5 hours
+### 12/16/2020 (5hrs)
+- Finalizing project presentation
+- Presentations 
+
+# Total: 109.5 hours
