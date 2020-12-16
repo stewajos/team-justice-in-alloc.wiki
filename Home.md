@@ -27,7 +27,7 @@ Project arose from the need to fulfill these specifications:
 
 Given this, we designed an architecture for the process that anonymized the data in the back end, while providing a simple UI to accomplish the single task. 
 
-![architecture image]()
+![architecture image](https://github.com/stewajos/team-justice-in-alloc/blob/master/images/architecture.png)
 
 The process starts with a user entering their email, which is saved locally to the device. They can either start a new allocation, look at their history of transactions, change their email in the settings, ~~or look for common questions on the help screen~~(this function was planned, but not yet implemented). 
 
