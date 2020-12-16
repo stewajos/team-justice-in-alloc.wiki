@@ -30,6 +30,8 @@ One such issue is the scaling from mobile to web. The web functionality in Flutt
 
 https://projalek.com/#/
 
+https://github.com/stewajos/team-justice-in-alloc/issues/132#issue-769220195
+
 
 
 
