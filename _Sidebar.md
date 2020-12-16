@@ -2,18 +2,18 @@
 * [Project Alek](https://github.com/stewajos/team-justice-in-alloc/wiki)
 
 ## Deliverables
-* [Prospectus]()
-* [Feasibility Study]()
-* [Sprint 1 Report]()
-* [Sprint 2 Presentation]()
-* [Sprint 3 Report]()
-* [Sprint 4 Presentation]()
-* [Sprint 5 Report]()
+* [Prospectus](https://github.com/stewajos/team-justice-in-alloc/wiki/Prospectus)
+* [Feasibility Study](https://docs.google.com/document/d/1wybZaIroyTQv-1rsj6mA1iZTtbp-tXNcTuZMZYkJczU)
+* [Sprint 1 Report](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-1)
+* [Sprint 2 Presentation](https://docs.google.com/presentation/d/1dgrMO924wV-Sf_fYItm1cdfgL3rE_1Ye4A1sZhiAsJk/edit?usp=sharing)
+* [Sprint 3 Report](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-3)
+* [Sprint 4 Presentation](https://docs.google.com/presentation/d/18VkEsVoU0TI8lj-kcN2GZdFGJvR6FlSCfexKaB4t3aQ/edit?usp=sharing)
+* [Sprint 5 Report](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-5)
 
 ## Journals
-* [Ethan's Journal]()
-* [Joshua's Journal]()
-* [Kyler's Journal]()
+* [Ethan's Journal](https://github.com/stewajos/team-justice-in-alloc/wiki/Ethan-Carter---Journal)
+* [Joshua's Journal](https://github.com/stewajos/team-justice-in-alloc/wiki/Joshua-Stewart-Journal)
+* [Kyler's Journal](https://github.com/stewajos/team-justice-in-alloc/wiki/Journal-Entries---Kyler-Kupres)
 
 ## Miscellaneous
 * [Meeting Notes]()
