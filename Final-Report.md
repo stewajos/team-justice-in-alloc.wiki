@@ -30,7 +30,7 @@ One such issue is the scaling from mobile to web. The web functionality in Flutt
 
 https://projalek.com/#/
 
-![](https://drive.google.com/file/d/1d3BRe8vEA5_0UG80uQGPdlyE8qqrmrLh/view?usp=sharing)
+
 
 
 
