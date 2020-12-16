@@ -24,7 +24,20 @@ Description
 
 ***
 
-Description
+We decided to go with Flutter for this project due to the abilities it provides. Being able to program for the Android, iOS, and experimental Web platforms all at once meant that we could develop an application that could fit any need our sponsor / users would want. This is not without flaws as there are some aspects of it that take away from the personality we could have added if we developed for each separately. 
+
+One such issue is the scaling from mobile to web. The web functionality in Flutter is still a bit rough and there was likely a way to customize it to look better, but you can see from this photo that the experience is very stretched out:
+
+https://projalek.com/#/
+
+![](https://drive.google.com/file/d/1d3BRe8vEA5_0UG80uQGPdlyE8qqrmrLh/view?usp=sharing)
+
+
+
+Compared to the mobile version shown here:
+
+
+The plugins used will be explained later, but we essentially used provider states in order to maintain all of the data we needed for this application. U
 
 ### Firebase Development
 
