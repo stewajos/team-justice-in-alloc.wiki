@@ -76,12 +76,16 @@ conclusion
 
 #### Major challenges
 
-something something, bad
+We had some sicknesses / other personal matters that drove our development ability down quite a bit. This was partially countered by the sheer amount of work we all did early but it was still a challenge towards the end of the development cycle. 
+
+Another challenge we had was the overall challenge of learning Flutter. Now that we have worked on this application for awhile there are some aspects of the application that definitely could have been done in a way that would have been even better than it already is. This includes things that were coded in an overly complicated way when it really didn't need to be. It caused some issues with widgets resizing properly / aligning with what the design was supposed to be.
 
 #### Future Work
 
-This project has a lot of integrated services that require maintenance to some degree. The current area of biggest concern is that the Firebase rules need to be updated to only allow read and writes of a certain type. 
+This project has a lot of integrated services that require maintenance to some degree. The current area of biggest concern is that the Firebase rules need to be updated to only allow read and writes of a certain type. There are some flaws with the UI and some small bugs that cause the keyboard to act weird, but otherwise the application itself is fairly simplistic. 
 
 #### Keys to success
 
-Communicate and start early. You can't start early enough. 
+Communicate and start early. You can't start early enough. We had the benefit of starting this project early, which meant that things got done much sooner than they would have otherwise. We ran into some issues later on in the semester and that early start saved us from having to catch up on a lot of work. 
+
+Research is also incredibly important for a project like this. Flutter itself was a hurdle for some of our teammates and that is without all the plugins that we had to use. Being able to accurately search for information saved the team a large amount of time when trying to find solutions. 
