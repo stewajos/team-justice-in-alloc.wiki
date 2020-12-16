@@ -16,5 +16,5 @@
 * [Kyler's Journal](https://github.com/stewajos/team-justice-in-alloc/wiki/Journal-Entries---Kyler-Kupres)
 
 ## Miscellaneous
-* [Meeting Notes]()
+* [Meeting Notes](https://drive.google.com/drive/folders/1IR8nBrFFYUG-I1NomtJ6wJpXPXPAYeHq?usp=sharing)
 * [Poster]()
