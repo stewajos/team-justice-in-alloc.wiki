@@ -18,6 +18,7 @@
 #### - [Lightning Talk Video](https://drive.google.com/file/d/1ORpcUjJUS3QR7A9tRXiA8ryKXAoA1IFN/view?usp=sharing)
 #### - [Lightning Talk Slides](https://docs.google.com/presentation/d/1A5FhbEcEfDhBv6B9ujVDjwIlFRzTcmEtUqL8y0uTUcI/edit?usp=sharing)
 ### 6. [Links and Resources]()
+### 7. [Final Report](https://github.com/stewajos/team-justice-in-alloc/wiki/Final-Report)
 
 ## Project Summary
 
