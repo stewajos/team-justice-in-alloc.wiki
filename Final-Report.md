@@ -51,6 +51,14 @@ Description
 ### Areas of Technical Growth
 
 ***
+# Kyler Kupres
+I am currently working as a Software Engineer at a company which is focusing primarily on new Flutter applications. This meant that I had some experience coming into this project and was glad that we decided Flutter would be the best tool for this application. With this in mind, there was a large amount that I did not know and learned through this project. 
+
+Firebase was a weakness of mine, and although I was not specifically the person to implement it, I feel as though I now have a better grasp on how the overall structure of it works within Flutter. The same can be said for the PDF service MailGun. I was the one that went through and formatted the send-able PDF in a way that interfaced with the providers that were created and it was the first time I had ever done something like that. 
+
+Android deployment is next. The original plan was to release on as many platforms as possible and the app is setup to do so with the exception of a few configuration details for iOS. In the end, we were told that we only really needed to deploy on Android and that is what we did. I have never actually gone through the steps of deployment and this was an absolutely wonderful chance to learn. The application is now available on the Google Play store at the following link: 
+
+https://play.google.com/store/apps/details?id=com.projalek.allocation_app
 
 ### Software Engineering Code of Ethics and Professional Practice
 
@@ -66,13 +74,13 @@ Description
 
 ***
 
-We had some turmoil due to personal matters that did interfere with the progress of the project but also were very forthcoming about things going on in our personal lives that allowed us to support each other in the project. this gave us an idea of what was reasonable to expect from each team member. Due to varying skills, we weren't able to contribute the same amount of work but did contribute the same amount of effort to the project which gave us a great project in the end. 
+Something something proud
 
 ### Conclusion
 
 ***
 
-conclusion
+Project Alek has been a wonderful project to work on as a whole. The entirety of the team is coming out of this with more knowledge about a popular programming language than ever before and we feel that we have made something that can be incredibly useful given time. This application was created to fill a gap between randomization and validation. There were many applications out there that provide randomized selections of data but none of them had a way to truly verify that the application was run in a fair and verifiable way. There are many improvements that could still be made but we feel that we have provided the absolute best application we could given the time available to us. 
 
 #### Major challenges
 
