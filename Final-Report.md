@@ -48,10 +48,10 @@ Description
 
 #### Mailgun
 
-### Areas of Technical Growth
+## Areas of Technical Growth
 
 ***
-# Kyler Kupres
+### Kyler Kupres
 I am currently working as a Software Engineer at a company which is focusing primarily on new Flutter applications. This meant that I had some experience coming into this project and was glad that we decided Flutter would be the best tool for this application. With this in mind, there was a large amount that I did not know and learned through this project. 
 
 Firebase was a weakness of mine, and although I was not specifically the person to implement it, I feel as though I now have a better grasp on how the overall structure of it works within Flutter. The same can be said for the PDF service MailGun. I was the one that went through and formatted the send-able PDF in a way that interfaced with the providers that were created and it was the first time I had ever done something like that. 
