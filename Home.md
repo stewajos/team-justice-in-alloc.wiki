@@ -60,7 +60,8 @@ To set up our emailing capability, we used Mailgun as it already had plugin supp
 ***
 
 #### [Provider](https://pub.dev/packages/provider)
-Kyler, you were the most familiar with this part. Would you write this one? Thanks. - Ethan
+This was the plugin used in order to handle application states. The provider plugin allows us to create a model, a provider, and a state that all work together. A new state is created which contains all of the data for an allocation run. This included the email inserted, the list generated, the history data (loaded and saved from here to the device), and also any data that had to be pulled from Firebase and stored for usage in the history and report. This was used throughout the application to manage stored variables and to update screens so that everything was using the correct state. It is essentially an entire state management tool that works wonderfully for these types of applications. 
+
 
 #### [PDF](https://pub.dev/packages/pdf)
 Joshua, could you add this? Thanks. - Ethan
