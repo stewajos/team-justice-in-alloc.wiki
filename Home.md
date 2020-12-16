@@ -1,26 +1,87 @@
-## Table of Contents
+_Prepared by: Ethan C. Joshua S. Kyler K._
 
-### 1. Project Summary
-### 2. [Prospectus](https://github.com/stewajos/team-justice-in-alloc/wiki/Prospectus)
-### 3. [Feasibility Study](https://docs.google.com/document/d/1wybZaIroyTQv-1rsj6mA1iZTtbp-tXNcTuZMZYkJczU)
-####       - [Feasibility Slides](https://docs.google.com/presentation/d/1UH3fKjbWpD_gOcHwzm99hBD8qpN-ZAXOXbp6-_jZYnU/edit?usp=sharing)
-### 4. Journals
-#### - [Ethan Carter](https://github.com/stewajos/team-justice-in-alloc/wiki/Ethan-Carter---Journal)
-#### - [Joshua Stewart](https://github.com/stewajos/team-justice-in-alloc/wiki/Joshua-Stewart-Journal) 
-#### - [Kyler Kupres](https://github.com/stewajos/team-justice-in-alloc/wiki/Journal-Entries---Kyler-Kupres) 
-### 5. Deliverables
-#### - [Sprint 1](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-1)
-#### - [Sprint 2](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-2) - [Slides](https://docs.google.com/presentation/d/1dgrMO924wV-Sf_fYItm1cdfgL3rE_1Ye4A1sZhiAsJk/edit?usp=sharing)
-#### - [Sprint 3](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-3)
-#### - Sprint 4 - [Slides](https://docs.google.com/presentation/d/18VkEsVoU0TI8lj-kcN2GZdFGJvR6FlSCfexKaB4t3aQ/edit?usp=sharing)
-#### - [Sprint 5](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-5)
-#### - [Final Presentation Slides](https://docs.google.com/presentation/d/1FzjSsSavyll1WxiArcdQ2FaUEybXjF3jo5jbd4MkYfw/edit?usp=sharing)
-#### - [Lightning Talk Video](https://drive.google.com/file/d/1ORpcUjJUS3QR7A9tRXiA8ryKXAoA1IFN/view?usp=sharing)
-#### - [Lightning Talk Slides](https://docs.google.com/presentation/d/1A5FhbEcEfDhBv6B9ujVDjwIlFRzTcmEtUqL8y0uTUcI/edit?usp=sharing)
-### 6. [Links and Resources]()
-### 7. [Final Report](https://github.com/stewajos/team-justice-in-alloc/wiki/Final-Report)
+### Abstract
 
-## Project Summary
+***
 
-Project Alek exists to create a means of randomizing the selections of individuals for limited goods/services with the ability to generate reports on the means of this selection. This is developed with the coordination and assistance of [GVSU](https://www.gvsu.edu/) and [Dr. Byrnes](https://www.gvsu.edu/philosophy/jeffrey-byrnes-145.htm). 
+The current world of applied ethics in medicine offers a wide variety of contest on how limited resources should be allocated. Whether it is by the purse of the individual, the amount of dependents, their age and demographic, their likeliness to contribute to society and overall social points, most can agree there isn't a level playing field that makes this choice come easy. That's where Project Alek comes in as a neutral, white-box solution that is random in it's selection. 
 
+Project Alek is a mobile app that aims to allow its users to randomly choose individuals from a population, given an amount of limited supply. Built in Flutter and integrated with Firebase as well as a variety of other resources, it allows each allocation run to be verifiable and provable in a reasonably assured manner. It accomplishes all the major goals that were laid out at the start of the project; lightweight, email integration, verifiable results and effectively allocates resources in a random way.
+
+### Introduction
+
+***
+
+Project Alek was designed with the medical field in mind as Covid-19 has hit the world and scarce amounts of ventilators and other supplies are needed to maintain the health and livelihood of people. This does not mean that it is limited to this application. We designed this application to work under any situation where things need to be distributed in a way where there is no applicable bias. A list is generated with user-inputted names or potentially auto-generated id's. These lists are used to randomly pick an amount of data depending on how much of a resource is available and is then displayed to the user. A PDF with the report data is also automatically generated and sent to whatever email was provided at the start of the application. Firebase is implemented as well and stores a specific hashkey for a run which is displayed to the user at multiple points. This hashkey is unique and insures that a specific run of the data cannot be replicated without having an entirely different hashkey. Local history functionality displays the last runs with the list generated and this hashkey is displayed there as well.
+
+### Project Alek
+
+***
+
+Description
+
+### Flutter Development
+
+***
+
+Description
+
+### Firebase Development
+
+***
+
+Description
+
+### Emailing Services and Domain
+
+***
+
+Description
+
+### Plugins
+
+***
+
+#### Provider
+
+#### PDF
+
+#### Mailgun
+
+### Areas of Technical Growth
+
+***
+
+### Software Engineering Code of Ethics and Professional Practice
+
+***
+
+#### Principle x: DESCRIPT
+
+_x.xx Full name_
+
+Description
+
+### Teamwork Reflection 
+
+***
+
+Something something proud
+
+### Conclusion
+
+***
+
+conclusion
+
+#### Major challenges
+
+something something, bad
+
+#### Future Work
+
+This project has a lot of integrated services that require maintenance to some degree. The current area of biggest concern is that the Firebase rules need to be updated to only allow read and writes of a certain type. 
+
+#### Keys to success
+
+Communicate and start early. You can't start early enough. 
