@@ -66,7 +66,7 @@ Description
 
 ***
 
-Something something proud
+We had some turmoil due to personal matters that did interfere with the progress of the project but also were very forthcoming about things going on in our personal lives that allowed us to support each other in the project. this gave us an idea of what was reasonable to expect from each team member. Due to varying skills, we weren't able to contribute the same amount of work but did contribute the same amount of effort to the project which gave us a great project in the end. 
 
 ### Conclusion
 
