@@ -132,4 +132,7 @@ Worked on the final presentation and getting resources buttoned up from the team
 ### 12/11/2020 - 2 hours
 Resolved DNS issues with the domain, and updated the emailing service to utilize it. This finished the last major requirement, which is to be able to send emails to any valid email.
 
-# Total Time - 102.50 hours
+### 12/16/2020 - 6.5 hours
+Wrapped up final documentation, got the team together and ran the presentation.
+
+# Total Time - 109.00 hours
