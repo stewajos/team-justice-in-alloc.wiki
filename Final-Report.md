@@ -38,8 +38,10 @@ https://projalek.com/#/
 
 Compared to the mobile version shown here:
 
+![](https://user-images.githubusercontent.com/24738900/102398499-5ac9d180-3fad-11eb-8c42-883aaa9fd74e.PNG)
 
-The plugins used will be explained later, but we essentially used provider states in order to maintain all of the data we needed for this application. U
+
+The plugins used will be explained later, but we essentially used provider states in order to maintain all of the data we needed for this application. The history section of the application uses Shared Preferences to store a list of history models with data from the provider and is then loaded back into the application when the history page is loaded. It is an easy and efficient way to store the data that only goes away when the application is uninstalled. We did things this way because we did not want users to have the ability to delete the history of a run and then run the application again to get different results. The main development challenge of this application is that we wanted to avoid storing as much personal data as possible. 
 
 ### Firebase Development
 
