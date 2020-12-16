@@ -24,33 +24,47 @@ Description
 
 ***
 
-Description
+Kuler, would you mind writing this portion?
 
 ### Firebase Development
 
 ***
 
-Description
+Firebase was an integral tool in this application. We used Firebase Functions to generate a random list derived from set parameters, which allows us to modify it without redeploying the entire app. It also allows us to keep that process off the device, making it more secure from those who would try and alter the results. Anonymous results were then timestamped and sent off to our document based storage with Firestore. We also utilized Firebase configs to store API Keys and other secret information. The client requests these resources before starting their transactions, so an offline use of this application is not possible. Firebase Hosting was also incredibly useful for quick deployment and testing of functionality, when UI was not the most important. It also allowed our sponsor and other users test the Application and find any bugs. 
 
 ### Emailing Services and Domain
 
 ***
 
-Description
+To set up our emailing capability, we used Mailgun as it already had plugin support with Flutter and worked quite well. It's overall usage is quite simple, but does require safe handling of an API key. To be able to send emails to anyone, we were required to provide it with a domain and attach new Hosting documents to it (CNAME, TXT). To do this, we used NameCheap, a popular, cheap and easy to use hosting site. We purchased [projalek.com](projalek.com), which currently hosts the web version of the app. This version is generally more up to date since it can be deployed immediately after any changes. 
 
 ### Plugins
 
 ***
 
-#### Provider
+#### [Provider](https://pub.dev/packages/provider)
+Kyler, you were the most familiar with this part. Would you write this one? Thanks. - Ethan
 
-#### PDF
+#### [PDF](https://pub.dev/packages/pdf)
+Joshua, could you add this? Thanks. - Ethan
 
-#### Mailgun
+#### [Mailgun](https://pub.dev/packages/mailgun)
+To use mailgun with flutter, you can use this plugin that greatly simplifies the already existing API options for mailgun.
+
+#### [Crypt](https://pub.dev/packages/crypt)
+To encrypt jsons and convert them into a hashkey, we used crypt. It's a neat plugin that does basic functions your computer does for you everyday. 
 
 ### Areas of Technical Growth
 
 ***
+#### Ethan Carter
+> Coming into this, I had no flutter experience, and had only used the Firebase's Firestore in a webapp. I had never attempted to do integrate the amount of resources that we had used in this project before. I felt the best in my role architecting the app and managing the project with zenhub. My flutter abilities have improved from non-existent to doable. I don't know if I can put something together in the same amount of time as Kyle, or make it look half as good, but it'll exist. That was good enough for this application. Using a lot of the lessons learned in professional experience before this course, I was able to set up a strong relationship with our sponsor, answering any questions and being consistent with my updates and expectations. My normal work doesn't deal with a lot of pure development, and I'm glad I got this time to do just that, and do it well. 
+
+#### Joshua Stewart
+> Lorem Ipsum
+
+#### Kyler Kupres
+> Lorem Ipsum
 
 ### Software Engineering Code of Ethics and Professional Practice
 
@@ -80,8 +94,11 @@ something something, bad
 
 #### Future Work
 
-This project has a lot of integrated services that require maintenance to some degree. The current area of biggest concern is that the Firebase rules need to be updated to only allow read and writes of a certain type. 
+ * This project has a lot of integrated services that require maintenance to some degree. The current area of biggest concern is that the Firebase rules need to be updated to only allow read and writes of a certain type. 
+ * The Firestore is currently used for write-only. While it possible to search it for transactions, it's increasingly tedious to do so. Some work will be required to either generate a better naming scheme, or make a tool for searching the documents based on their contents. 
 
 #### Keys to success
 
-Communicate and start early. You can't start early enough. 
+ * Communicate and start early. You can't start early enough. _- E.C._
+ * Plugins plugins plugins. Don't reinvent the wheel. _- E.C._
+ * Break down your tasks into the simplest components. Going to integrate a plugin? Add it to your dependencies, try and run it. Find it's simplest function and try and implement, even if that's not what you were intending to use it for. _- E.C._
