@@ -86,5 +86,5 @@ Made adjustments to test plan for documentation purposes
 Meeting with Dr.Byrnes and Ethan on the next steps for the project. 
 
 ## ** 12/16/2020 - (5 hours)**
-Team worked on final report updated Wiki
-**Total Hours: 87.00 **
+The team worked on final report updated Wiki
+**Total Hours: 92.00 **
