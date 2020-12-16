@@ -74,9 +74,9 @@ Description
 
 ***
 
-Something something proud
+Our team has been absolutely wonderful as a whole. There were some sprints that could have gone much better and there were sprints that were absolutely amazing. I believe that everyone was able to work together in a way that benefited everyone and the communication through Discord, Slack, and other means went over very well. We were able to check pull requests and fix issues in a minimal amount of time while keeping a professional standard that we wanted to maintain. 
 
-### Conclusion
+## Conclusion
 
 ***
 
