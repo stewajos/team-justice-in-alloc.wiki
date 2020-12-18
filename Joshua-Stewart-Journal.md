@@ -32,7 +32,7 @@ Met with the team to go over the backlog and assign tasks to each other as well 
 Researched the feasibility of adding feedback to screens.
 
 ## **10/03/2020 - (4 hours)**
-Went through Flutter tutorials.
+Went through Dart tutorials.
 
 ## **10/6/2020 - (2.5 hours)**
 Met with Dr. Byrnes, reworked our zenhub and project management to be more intuitive and friendly. Broke up tasks and set up better tracking.
