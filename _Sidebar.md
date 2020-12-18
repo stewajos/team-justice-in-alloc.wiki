@@ -9,6 +9,7 @@
 * [Sprint 3 Report](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-3)
 * [Sprint 4 Presentation](https://docs.google.com/presentation/d/18VkEsVoU0TI8lj-kcN2GZdFGJvR6FlSCfexKaB4t3aQ/edit?usp=sharing)
 * [Sprint 5 Report](https://github.com/stewajos/team-justice-in-alloc/wiki/Sprint-5)
+* [Test Plan](https://docs.google.com/document/d/17VulEi47IJB3x1e-cNGJ_IjGA57DrR2_KFr16kPQnc8/)
 
 ## Journals
 * [Ethan's Journal](https://github.com/stewajos/team-justice-in-alloc/wiki/Ethan-Carter---Journal)
